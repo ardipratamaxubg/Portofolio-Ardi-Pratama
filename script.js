@@ -7,14 +7,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  const currentPath = window.location.pathname.toLowerCase();
+  // Ambil nama file saja, misalnya: "", "index.html", "portofolio.html", "contact.html"
+  const currentFile = window.location.pathname.split('/').pop().toLowerCase();
 
-  if (currentPath.includes('portofolio') || currentPath.includes('portfolio')) {
+  if (currentFile.includes('portofolio') || currentFile.includes('portfolio')) {
     setActiveNav('portofolio');
     return;
   }
 
-  if (currentPath.includes('contact') || currentPath.includes('kontak')) {
+  if (currentFile.includes('contact') || currentFile.includes('kontak')) {
     setActiveNav('contact');
     return;
   }
@@ -51,4 +52,3 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
-
